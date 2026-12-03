@@ -1,0 +1,23 @@
+[
+ {
+  "name": "Finding faster quantum algorithms with",
+  "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+  "source": "Hacker News",
+  "score": 130,
+  "blurb": "Finding faster quantum algorithms with agents and formal verification"
+ },
+ {
+  "name": "Agent harnesses need their",
+  "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+  "source": "Hacker News",
+  "score": 92,
+  "blurb": "Agent harnesses need their eBPF"
+ },
+ {
+  "name": "How we secure Figma's multiplayer agent",
+  "url": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+  "source": "Hacker News",
+  "score": 21,
+  "blurb": "How we secure Figma's multiplayer agent platform"
+ }
+]
