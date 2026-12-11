@@ -1,0 +1,16 @@
+[
+ {
+  "name": "I asked my agent for a Kubernetes",
+  "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+  "source": "Hacker News",
+  "score": 49,
+  "blurb": "I asked my agent for a Kubernetes cluster. It built me Buubernetes"
+ },
+ {
+  "name": "Claude Duet",
+  "url": "https://www.producthunt.com/products/claude",
+  "source": "Product Hunt",
+  "score": 0,
+  "blurb": "<p> Proactive AI agent for work </p> <p> <a href=\"https://www.producthunt.com/products/claude?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_s"
+ }
+]
