@@ -1,0 +1,23 @@
+[
+ {
+  "name": "Google releases an open",
+  "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+  "source": "Hacker News",
+  "score": 107,
+  "blurb": "Google releases an open-source tool that reduces coding agent token usage"
+ },
+ {
+  "name": "SSHush",
+  "url": "https://sshu.sh/",
+  "source": "Hacker News",
+  "score": 80,
+  "blurb": "SSHush \u2013 a policy-aware SSH agent"
+ },
+ {
+  "name": "Tarry",
+  "url": "https://www.producthunt.com/products/tarry",
+  "source": "Product Hunt",
+  "score": 0,
+  "blurb": "<p> A personal assistant that runs the AI on your own PC </p> <p> <a href=\"https://www.producthunt.com/products/tarry?utm_campaign=producthunt-atom-posts-feed&u"
+ }
+]
